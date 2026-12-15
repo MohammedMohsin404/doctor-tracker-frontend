@@ -36,3 +36,4 @@ Next.js App Router pages (`/login`, `/dashboard`, `/doctors`, `/doctors/[id]`, `
 ![Doctors (desktop)](public/screenshots/doctors-desktop.png)
 
 ![Dashboard (mobile)](public/screenshots/dashboard-mobile.png)
+

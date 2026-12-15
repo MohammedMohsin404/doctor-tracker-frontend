@@ -9,7 +9,7 @@ Doctor Tracker is a secure Next.js admin portal for managing doctors and their p
 
 ## Demo credentials (superadmin)
 - Email: `admin@doctortracker.demo`
-- Password: `Doctor@123`
+- Password: shared privately with the submission (not stored in this repository)
 
 ## Authentication & approval flow
 - Sign up with Google or email/password at `/signup`; new accounts are created as **pending**.

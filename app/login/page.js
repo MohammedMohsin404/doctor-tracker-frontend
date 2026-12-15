@@ -7,7 +7,7 @@ import GoogleButton from '@/components/GoogleButton';
 
 export default function Login() {
   const router = useRouter();
-  const [form, setForm] = useState({ email: 'admin@doctortracker.demo', password: 'Doctor@123' });
+  const [form, setForm] = useState({ email: '', password: '' });
   const [message, setMessage] = useState(null);
   const [busy, setBusy] = useState(false);
 
@@ -57,8 +57,7 @@ export default function Login() {
           New here? <Link href="/signup" className="text-blue-600 font-medium">Create an account</Link>
         </p>
         <p className="text-xs text-slate-400 text-center">
-          New accounts need superadmin approval before first sign-in.<br />
-          Demo superadmin: admin@doctortracker.demo / Doctor@123
+New accounts need superadmin approval before first sign-in.
         </p>
       </form>
     </div>

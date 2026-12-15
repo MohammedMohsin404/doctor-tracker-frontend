@@ -19,7 +19,7 @@ Next.js App Router pages (`/login`, `/dashboard`, `/doctors`, `/doctors/[id]`, `
 
 ## Technical Decisions
 1. **Server-side search/filter/pagination:** the UI sends query params and renders one page at a time, so the browser never downloads the whole dataset and re-renders stay small — matching the indexed backend queries.
-2. **JWT in localStorage + route guard over cookie sessions:** frontend (Vercel) and API (Render) are cross-origin; a Bearer token avoids cross-site cookie/CORS complexity for this admin tool, with 401s forcing re-login. Trade-off noted: httpOnly cookies would be stronger against XSS in a production healthcare system.
+2. **JWT in localStorage + route guard over cookie sessions:** frontend and API are separate Vercel deployments and cross-origin; a Bearer token avoids cross-site cookie/CORS complexity for this admin tool, with 401s forcing re-login. Trade-off noted: httpOnly cookies would be stronger against XSS in a production healthcare system.
 
 ## Visual Evidence
 Desktop and mobile screenshots: see `public/screenshots/` (`dashboard-desktop.png`, `dashboard-mobile.png`, `doctors-desktop.png`) — captured from the deployed app before submission.

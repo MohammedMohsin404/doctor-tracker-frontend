@@ -3,6 +3,10 @@
 ## Description
 Doctor Tracker is a secure Next.js admin portal for managing doctors and their patients, with a chart dashboard, searchable/filterable/paginated tables, and full patient CRUD — built for the Care Guide BD frontend-focused full-stack task.
 
+## Live demo
+- Frontend: https://doctor-tracker-frontend-virid.vercel.app
+- Backend API: https://doctor-tracker-backend-wine.vercel.app (health: /api/health)
+
 ## Demo credentials
 - Email: `admin@doctortracker.demo`
 - Password: `Doctor@123`
@@ -22,4 +26,8 @@ Next.js App Router pages (`/login`, `/dashboard`, `/doctors`, `/doctors/[id]`, `
 2. **JWT in localStorage + route guard over cookie sessions:** frontend and API are separate Vercel deployments and cross-origin; a Bearer token avoids cross-site cookie/CORS complexity for this admin tool, with 401s forcing re-login. Trade-off noted: httpOnly cookies would be stronger against XSS in a production healthcare system.
 
 ## Visual Evidence
-Desktop and mobile screenshots: see `public/screenshots/` (`dashboard-desktop.png`, `dashboard-mobile.png`, `doctors-desktop.png`) — captured from the deployed app before submission.
+![Dashboard (desktop)](public/screenshots/dashboard-desktop.png)
+
+![Doctors (desktop)](public/screenshots/doctors-desktop.png)
+
+![Dashboard (mobile)](public/screenshots/dashboard-mobile.png)
